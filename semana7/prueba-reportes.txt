@@ -1,0 +1,5 @@
+Cuando se realiza una petición POST a /reportes, los datos enviados se guardan en un arreglo llamado reportes que está en memoria.
+
+Luego, al hacer una petición GET a /reportes, se pueden visualizar todos los reportes que han sido registrados.
+
+Si el servidor se reinicia, los datos se eliminan porque no se está usando una base de datos, sino almacenamiento en memoria.
